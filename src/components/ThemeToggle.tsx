@@ -1,18 +1,17 @@
 import React from "react";
 import { Pressable, Text, StyleSheet } from "react-native";
 import { useTheme } from "../context/ThemeContext";
+import { Feather } from "@expo/vector-icons";
 
 export default function ThemeToggle() {
   const { isDark, setIsDark } = useTheme();
   return (
-    <Pressable
-      style={[
-        styles.button,
-        { backgroundColor: isDark ? "#facc15" : "#f97316" },
-      ]}
-      onPress={() => setIsDark(!isDark)}
-    >
-      <Text style={styles.text}>{isDark ? "Light" : "Dark"}</Text>
+    <Pressable onPress={() => setIsDark(!isDark)}>
+      <Feather
+        name={isDark ? "moon" : "sun"}
+        style={[styles.button, { color: isDark ? "#fff" : "#102a43" }]}
+        size={20}
+      />
     </Pressable>
   );
 }
@@ -23,5 +22,4 @@ const styles = StyleSheet.create({
     paddingVertical: 6,
     borderRadius: 6,
   },
-  text: { color: "#fff", fontWeight: "600" },
 });

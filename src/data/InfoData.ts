@@ -1,13 +1,49 @@
 export const SKILLS = [
-  "React Native",
-  "React",
-  "JavaScript",
-  "TypeScript",
-  "Node.js",
-  "Python",
-  "PyTorch",
-  "Scikit-Learn",
-  "Machine Learning"
+  {
+    id: "1",
+    skill: "React Native",
+    icon: "react"
+  },
+  {
+    id: "2",
+    skill: "React",
+    icon: "react"
+  },
+  {
+    id: "3",
+    skill: "JavaScript",
+    icon: "js"
+  },
+  {
+    id: "4",
+    skill: "TypeScript",
+    icon: "code" // FontAwesome5 does not have a specific TypeScript brand icon; "code" is the semantic fallback.
+  },
+  {
+    id: "5",
+    skill: "Node.js",
+    icon: "node-js"
+  },
+  {
+    id: "6",
+    skill: "Python",
+    icon: "python"
+  },
+  {
+    id: "7",
+    skill: "PyTorch",
+    icon: "fire" // Symbolic fallback: "fire" represents the "Torch".
+  },
+  {
+    id: "8",
+    skill: "Scikit-Learn",
+    icon: "cogs" // Symbolic fallback: Represents processing tools/engineering.
+  },
+  {
+    id: "9",
+    skill: "Machine Learning",
+    icon: "brain"
+  }
 ];
 
 export const PROJECTS = [
