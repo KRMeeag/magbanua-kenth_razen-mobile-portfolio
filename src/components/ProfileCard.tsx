@@ -9,13 +9,14 @@ export default function ProfileCard() {
   return (
     <View style={styles.card}>
       <Image
-        source={require("../../assets/profile.jpg")}
+        source={{
+          uri: 'https://media.licdn.com/dms/image/v2/D5603AQHfLsIDLqzKeA/profile-displayphoto-crop_800_800/B56Zvo3tpJHsAM-/0/1769138478222?e=1770854400&v=beta&t=aF72vMnO9WEFcOsy5_39oZ2iVw34jnWEOFoPckjfOl8',
+        }}
         style={styles.avatar}
       />
-      <Text style={styles.name}>Luna — Software Engineer</Text>
+      <Text style={styles.name}>Kenth Razen M. Magbanua</Text>
       <Text style={styles.bio}>
-        Full-stack developer focused on mobile apps, ML prototypes, and systems
-        work.
+        Hello! I am a 3rd Year Computer Science Student at De La Salle Lipa. I am an aspiring software engineer with a specialization of integrating data science insights through machine learning.
       </Text>
     </View>
   );

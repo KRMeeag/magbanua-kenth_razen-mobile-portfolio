@@ -9,9 +9,9 @@ export default function ContactCard() {
   return (
     <View style={styles.container}>
       <Text style={styles.title}>Contact</Text>
-      <Text style={styles.text}>Email: your.email@example.com</Text>
-      <Text style={styles.text}>GitHub: github.com/yourusername</Text>
-      <Text style={styles.text}>LinkedIn: linkedin.com/in/yourusername</Text>
+      <Text style={styles.text}>Email: kenthrazenmagbanua@gmail.com</Text>
+      <Text style={styles.text}>GitHub: github.com/krmeaag</Text>
+      <Text style={styles.text}>LinkedIn: linkedin.com/in/kenthrazenmagbanua</Text>
     </View>
   );
 }
