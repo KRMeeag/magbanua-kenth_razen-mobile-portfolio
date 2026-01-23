@@ -11,7 +11,6 @@ import { contactThemedStyles } from "../styles/contactCardStyles";
 
 export default function ContactCard() {
   const { isDark } = useTheme();
-  // Pass isDark to styles to handle specific borders or text colors if needed
   const styles = contactThemedStyles(isDark);
 
   const openLink = (url: string) =>
@@ -48,7 +47,7 @@ export default function ContactCard() {
           </View>
         </TouchableOpacity>
 
-        {/* Facebook Card - Narrower (flex: 1) */}
+        {/* Facebook Card */}
         <TouchableOpacity
           style={[styles.card, styles.cardFb]}
           onPress={() => openLink("https://facebook.com/kenthrazenmagbanua")}

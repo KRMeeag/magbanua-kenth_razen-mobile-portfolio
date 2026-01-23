@@ -43,7 +43,7 @@ export default function ProjectItem({ project }: any) {
         <Text style={styles.expandIcon}>{expanded ? "−" : "+"}</Text>
       </View>
 
-      {/* TECH CHIPS: Always visible for quick scanning */}
+      {/* TECH CHIPS */}
       <View style={styles.chipContainer}>
         {project.tech.map((tech: string, index: number) => (
           <View key={index} style={styles.chip}>

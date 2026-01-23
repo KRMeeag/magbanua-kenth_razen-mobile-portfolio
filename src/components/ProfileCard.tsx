@@ -10,7 +10,6 @@ export default function ProfileCard() {
 
   return (
     <View style={styles.container}>
-      {/* Profile Image - Positioned Absolute to overlap */}
       <View style={styles.avatarContainer}>
         <Image
           source={{
@@ -26,8 +25,6 @@ export default function ProfileCard() {
         <Text style={styles.handle}>@krmeaag</Text>
 
         <View style={styles.divider} />
-
-        {/* Info Rows (Mimicking the list in your reference image) */}
         <View style={styles.infoRow}>
           <FontAwesome5 name="university" size={14} color={styles.iconColor.color} style={{ width: 20 }} />
           <Text style={styles.infoText}>CS Student at De La Salle Lipa</Text>
