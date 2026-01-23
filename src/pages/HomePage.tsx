@@ -25,7 +25,7 @@ export default function HomePage() {
               <Text
                 style={[styles.headerText, { color: isDark ? "#fff" : "#000" }]}
               >
-                Portfolio
+                Welcome!
               </Text>
               <ThemeToggle />
             </View>
