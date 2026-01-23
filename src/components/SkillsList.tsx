@@ -11,9 +11,11 @@ export default function SkillsList() {
     <View style={styles.container}>
       <Text style={styles.title}>Skills</Text>
       <FlatList
-        horizontal
         data={SKILLS}
         keyExtractor={(item) => item}
+        numColumns={3}
+        columnWrapperStyle={{ gap: 3 }}
+        contentContainerStyle={{ gap: 3 }}
         renderItem={({ item }) => (
           <View style={styles.skill}>
             <Text style={styles.skillText}>{item}</Text>
@@ -39,6 +41,8 @@ const themedStyles = (isDark: boolean) =>
       backgroundColor: isDark ? "#222" : "#e0e0e0",
       borderRadius: 20,
       marginRight: 8,
+      marginTop: 8,
+      alignSelf: "flex-start",
     },
     skillText: { color: isDark ? "#fff" : "#000" },
   });
